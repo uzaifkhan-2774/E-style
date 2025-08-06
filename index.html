@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-stlyle</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link
+    rel="stylesheet"
+   href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css" integrity="sha512-J2Gce+WmOttffHOrVKLTlzxIalPXUMDbSfn5ADqp8Vj9EngnjNHr+jjiL3ZB8muEzo+K51gU10X+0eGqGNL7QA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body class="bg-primary-subtle">
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-dark-subtle nav-data">
+      <div class="container-fluid">
+        <div class="container d-flex align-items-center">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul
+              class="navbar-nav me-auto mb-2 mb-lg-0 d-flex align-items-center"
+            >
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#"
+                  ><img
+                    src="https://i.pinimg.com/736x/6a/da/da/6adadab5450c22e4996de4dd0a6e0bf9.jpg"
+                    style="width: 70px; border-radius: 50px"
+                    alt=".."
+                /></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Link</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Dropdown
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#">Something else here</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" aria-disabled="false">Our products</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" aria-disabled="false">Contact</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- carousle -->
+    <div class="container-fluid parent">
+      <div
+        id="carouselExample"
+        class="carousel slide container mt-3"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide-to="1"
+              class="active"
+            aria-current="true"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+          <button
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide-to="3"
+          aria-label="Slide 4"
+        ></button>
+        <button
+        type="button"
+        data-bs-target="#carouselExample"
+        data-bs-slide-to="4"
+        aria-label="Slide 5"
+      ></button>
+      <button
+      type="button"
+      data-bs-target="#carouselExample"
+      data-bs-slide-to="5"
+      aria-label="Slide 6"
+    ></button>
+        </div>
+
+        <div class="carousel-inner rounded shadow">
+          <div class="carousel-item active">
+            <img
+              src="https://cdn.pixabay.com/photo/2021/11/16/19/17/man-6801831_1280.jpg"
+              class="d-block w-100"
+              style="height: 400px;"
+              alt="Slide 1"
+            />
+          </div>
+          <div class="carousel-item ">
+            <img
+              src="https://cdn.pixabay.com/photo/2022/02/05/21/24/man-6995758_1280.jpg"
+              class="d-block w-100"
+              style="height: 400px; "
+              alt="Slide 2"
+            />
+          </div>
+          <div class="carousel-item  ">
+            <img
+              src="https://i.pinimg.com/1200x/65/31/49/653149ab09203287fb29060ca4078770.jpg"
+              class="d-block w-100"
+              style="height: 400px; "
+              alt="Slide 3"
+            />
+          </div>
+          <div class="carousel-item ">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0291/6266/8110/files/proper-jacket-length-short-men_1024x1024.png?v=1730761100"
+              class="d-block w-100"
+              style="height: 400px; "
+              alt="Slide 4"
+            />
+          </div>
+          <div class="carousel-item ">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0291/6266/8110/files/tailored-suit-shorter-man-fit_1024x1024.png?v=1730761098"
+              class="d-block w-100"
+              style="height: 400px; "
+              alt="Slide 5"
+            />
+          </div>
+          <div class="carousel-item ">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0291/6266/8110/files/short-mens-style-guide-main-image_1024x1024.png?v=1730761096"
+              class="d-block w-100"
+              style="height: 400px; "
+              alt="Slide 6"
+            />
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+  
+    </div>
+
+    <div class="container  d-flex justify-content-center my-4 ">
+      <button type="button" class=" btn  bg-dark text-white  ">
+        Purchase Now
+      </button>
+    </div>
+    <div class="container d-flex justify-content-center my-1">
+      <h2 class="text-primary-emphasis">your Style, Our Passion</h2>
+    </div>
+    <div
+      class="container d-flex justify-content-between align-items-center sm-col-1 bg-info-bg-subtle"
+    >
+      <h1>Our Products</h1>
+      <p class="text-light-emphasis" style="width: 500px">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente ipsam
+        assumenda qui voluptas autem suscipit, eos, amet velit minus
+        consequuntur culpa ex, unde nisi quod in soluta eaque ut dolorum.
+      </p>
+    </div>
+    <!-- cards section  -->
+    <div class="container my-5">
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4 d-flex justify-content-center shadow">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://images.unsplash.com/photo-1536896799204-08992dd73aa3?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="card-img-top"
+              style="height: 250px"
+              alt="..."
+            />
+            <div class="card-body text-left">
+              <h6 class="card-title">Suit Fits</h6>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos,
+                officiis debitis.
+              </p>
+              <a href="#" class="btn bg-dark text-white">Add to cart</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 d-flex justify-content-center shadow">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1658506732542-fab3b94279a9?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8bWFsZSUyMG1vZGVscyUyMGluJTIwZm9ybWFsfGVufDB8fDB8fHww"
+              class="card-img-top"
+              style="height: 250px"
+              alt="..."
+            />
+            <div class="card-body text-left">
+              <h6 class="card-title">Suit Lapels</h6>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos,
+                officiis debitis.
+              </p>
+              <a href="#" class="btn bg-dark text-white">Add to cart</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 d-flex justify-content-center shadow">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://images.unsplash.com/photo-1671116576212-44456cf44c3e?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fG1hbGUlMjBtb2RlbHMlMjBpbiUyMGZvcm1hbHxlbnwwfHwwfHx8MA%3D%3D"
+              class="card-img-top"
+              style="height: 250px"
+              alt="..."
+            />
+            <div class="card-body text-left">
+              <h6 class="card-title">Suit Fabrics</h6>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos,
+                officiis debitis.
+              </p>
+              <a href="#" class="btn bg-dark text-white">Add to cart</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 d-flex justify-content-center shadow">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://images.unsplash.com/photo-1600091166971-7f9faad6c1e2?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGJsYXplcnxlbnwwfHwwfHx8MA%3D%3D"
+              class="card-img-top"
+              style="height: 250px"
+              alt="..."
+            />
+            <div class="card-body text-left">
+              <h6 class="card-title">Suit Vents</h5>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos,
+                officiis debitis.
+              </p>
+              <a href="#" class="btn bg-dark text-white">Add to cart</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 d-flex justify-content-center shadow">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://images.unsplash.com/photo-1598915850252-fb07ad1e6768?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8YmxhemVyfGVufDB8fDB8fHww"
+              class="card-img-top"
+              style="height: 250px"
+              alt="..."
+            />
+            <div class="card-body text-left">
+              <h5 class="card-title">Suit Pockets</h5>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos,
+                officiis debitis.
+              </p>
+              <a href="#" class="btn bg-dark text-white">Add to cart</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 d-flex justify-content-center shadow p-1">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://images.unsplash.com/photo-1598808503746-f34c53b9323e?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGJsYXplcnxlbnwwfHwwfHx8MA%3D%3D"
+              class="card-img-top"
+              style="height: 250px"
+              alt="..."
+            />
+            <div class="card-body text-left">
+              <h5 class="card-title">suit canvas</h5>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos,
+                officiis debitis.
+              </p>
+              <a href="#" class="btn bg-dark text-white">Add to cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- contact us -->
+    <div class="container-fluid">
+      <div class="container  ">
+        <h4>Contact Us</h4>
+        <h1>Get In Touch With Us</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Consequuntur ut ipsa officia ducimus, aliquam quidem dicta mollitia itaque neque! Alias, nulla doloremque eveniet praesentium facere officiis vero autem illo distinctio.</p>
+      <div class="container d-flex py-5" style="justify-content: center;">
+        <div class="container ">
+          <h1>visit our shop</h1>
+          <div class="d-flex gap-5 mt-5" style="justify-content:between; align-items:start">
+      
+            <i class="fa-solid fa-location-dot fa-3x  text-danger w-20"style="justify-content:center; align-items:center" ></i>
+             <div class="w-80 text-body-secondary">
+              <h5>Our Location</h5>
+              <p class="">99 st, near bkc complex ,mumbai</p>
+            </div>
+          </div>
+          <div class="d-flex gap-5 mt-5 " style="justify-content:between; align-items:start">
+      
+            <i class="fa-solid fa-phone fa-3x   text-info w-20"style="justify-content:center; align-items:center" ></i>
+         
+            
+            <div class=" text-body-secondary w-80">
+              <h5 >Call Us </h5>
+              <p class="">+91-1244542354</p>
+            </div>
+          </div>
+          <div class="d-flex gap-5 mt-5 " style="justify-content:between; align-items:start">
+      
+            <i class="fa-solid fa-envelope fa-3x  text-primary-emphasis w-20"style="justify-content:center; align-items:center" ></i>
+         
+            
+            <div class=" text-body-secondary w-80">
+              <h5>E-mail</h5>
+              <p class="">e-style@gmail.com</p>
+            </div>
+          </div>
+          <div class="d-flex gap-5 mt-5 " style="justify-content:between; align-items:start; ">
+      
+            <i class="fa-solid fa-store fa-3x text-success w-20"style="justify-content:center; align-items:center" ></i>
+         
+            
+            <div class=" text-body-secondary w-80">
+              <h5 >shop time</h5>
+              <p class="">mon-sat, 9am to 8pm</p>
+            </div>
+          </div>
+        </div>  
+        <!-- form -->
+        <div class="container ">
+       
+          <div class="container bg-info-subtle py-2" style="border-radius: 20px;">
+            <h2 class="mb-4 d-flex"style="justify-content:center">Contact Us</h2>
+            <form >
+          
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your full name">
+              </div>
+          
+              
+              <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email">
+              </div>
+          
+             
+              <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" placeholder="Enter your password">
+              </div>
+          
+              
+              <div class="mb-3">
+                <label for="message" class="form-label">Your Message</label>
+                <textarea class="form-control" id="message" rows="4" placeholder="Type your message here..."></textarea>
+              </div>
+          
+             
+              <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="check">
+                <label class="form-check-label" for="check">I agree to terms and conditions</label>
+              </div>
+          
+             
+           <div class="d-flex px- " style="justify-content:center;">
+            <button type="submit" class="btn btn-primary px-5 ">Submit</button>
+           </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+      </div>
+    </div>
+    <!-- footer -->
+    <div class="container-fluid bg-dark " >
+      <div class="container text-center text-light py-2  ">
+        <div class="row">
+          <div class="col   " style="justify-content: center;">
+            <div> 
+              <img src="https://i.pinimg.com/736x/6a/da/da/6adadab5450c22e4996de4dd0a6e0bf9.jpg" alt="" class="rounded" style="width: 80px;"/>
+              <h2>e-style</h2>
+            </div>
+          
+          <p class="text-white-50">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, eos. Adipisci ex aspernatur eaque in!</p>
+          <div class="d-flex gap-3 my-4" style="justify-content: center;">
+            <i class="fa-solid fa-xmark fa-lg"></i>
+          <i class="fa-brands fa-linkedin fa-lg"></i>
+          <i class="fa-brands fa-instagram fa-lg"></i>
+          <i class="fa-brands fa-github fa-lg"></i>
+          <i class="fa-brands fa-facebook fa-lg"></i>
+          </div>
+
+
+          </div>
+          <div class="col">
+            <h5>Product</h5>
+            <p class="text-white-50"> features</p>
+            <p class="text-white-50">pricing</p>
+            <p class="text-white-50">integrations</p>
+            <p class="text-white-50">changieog</p>
+          </div>
+          <div class="col">
+            <h5>Resourses</h5>
+            <p class="text-white-50">documentations</p>
+            <p class="text-white-50">Tutirials</p>
+            <p class="text-white-50">Blog</p>
+            <p class="text-white-50">Support</p>
+          </div>
+          <div class="col">
+            <h5>About</h5>
+            <p class="text-white-50">Career</p>
+            <p class="text-white-50"> Contact</p>
+            <p class="text-white-50">Partners</p>
+            
+          </div>
+        </div>
+      </div>
+      <div class="container border-top border-light py-4 text-white-50 d-flex" style="justify-content:space-between;">
+        <p>@2025 E-style all right preserved.</p>
+        <div class="d-flex gap-4 ">
+          <p class="border-bottom  "> Privacy Policy</p>
+          <p class="border-bottom">Terms Of Service</p>
+          <p class="border-bottom">Coockies Setting</p>
+        
+        </div>
+      </div>
+    </div>
+
+
+    <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
